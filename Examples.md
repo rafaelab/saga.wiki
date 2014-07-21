@@ -47,10 +47,10 @@ m.add(ConditionalOutput('TEST-output.txt','Detected'))
 m.add(PeriodicBox(origin,Vector3d(200*Mpc)))
 
 # spectrum and composition
-minRigidity=100.*EeV
+minEnergy=10.*EeV
 maxRigidity=1000*EeV
 spectralIndex=-1.
-composition=SourceComposition(minRigidity,maxRigidity,spectralIndex)
+composition=SourceComposition(minEnergy,maxRigidity,spectralIndex)
 composition.add(nucleusId(A,Z),1.)
 source.addProperty(composition)
 
