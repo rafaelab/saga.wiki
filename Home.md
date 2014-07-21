@@ -1,7 +1,7 @@
 Welcome to the SAGA wiki!
 
 
-Installation
+[Installation](https://github.com/rafaelab/saga/wiki/Installation)
 
 Conventions and Units
 
